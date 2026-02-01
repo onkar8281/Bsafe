@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FCDD2E8F2F2C64FF00CFFDF6 /* PermissionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCDD2E8E2F2C64FF00CFFDF6 /* PermissionViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		FCDD2E6E2F2C648000CFFDF6 /* Bsafe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bsafe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCDD2E8E2F2C64FF00CFFDF6 /* PermissionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +50,11 @@
 		FCDD2E652F2C648000CFFDF6 = {
 			isa = PBXGroup;
 			children = (
+				FCDD2E8D2F2C64B600CFFDF6 /* Helpers */,
+				FCDD2E8C2F2C64AD00CFFDF6 /* Resources */,
+				FCDD2E8B2F2C64A200CFFDF6 /* Models */,
+				FCDD2E8A2F2C649900CFFDF6 /* Views */,
+				FCDD2E892F2C648F00CFFDF6 /* Controllers */,
 				FCDD2E702F2C648000CFFDF6 /* Bsafe */,
 				FCDD2E6F2F2C648000CFFDF6 /* Products */,
 			);
@@ -56,6 +66,42 @@
 				FCDD2E6E2F2C648000CFFDF6 /* Bsafe.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FCDD2E892F2C648F00CFFDF6 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				FCDD2E8E2F2C64FF00CFFDF6 /* PermissionViewController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		FCDD2E8A2F2C649900CFFDF6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FCDD2E8B2F2C64A200CFFDF6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FCDD2E8C2F2C64AD00CFFDF6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FCDD2E8D2F2C64B600CFFDF6 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Helpers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -132,6 +178,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FCDD2E8F2F2C64FF00CFFDF6 /* PermissionViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
